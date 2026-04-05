@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Custom license"
+
+[[mods]]
+modId="tacz_realisticblood"
+version="1.0.8"
+displayName="[TaCZ] RealisticBlood"
+displayURL="https://www.youtube.com/@moh66n"
+logoFile="logo.png"
+credits="E"
+authors="moh66"
+description="for tacz mod "
+
+# Start of user code block mod configuration
+# End of user code block mod configuration
+
+[[dependencies.tacz_realisticblood]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1]"
+    ordering="AFTER"
+    side="BOTH"
+
+
+
+
+# Start of user code block dependencies configuration
+# End of user code block dependencies configuration

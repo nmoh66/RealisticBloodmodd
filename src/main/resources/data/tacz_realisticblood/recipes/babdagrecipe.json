@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:paper"
+    }
+  },
+  "result": {
+    "item": "tacz_realisticblood:bandag",
+    "count": 3
+  }
+}
